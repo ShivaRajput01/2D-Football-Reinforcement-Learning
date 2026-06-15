@@ -1,0 +1,6 @@
+
+gym==0.26.2
+numpy
+matplotlib
+stable-baselines3==1.8.0
+shimmy
